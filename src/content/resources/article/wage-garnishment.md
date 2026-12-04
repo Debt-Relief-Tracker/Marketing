@@ -80,7 +80,7 @@ Proverbs 22:7 (CSB) says, "The rich rule over the poor, and the borrower is a sl
 
 ## Related reading
 
-More plain-English guides live in the [Debt Relief Tracker resources library](/resources/). If a collector is contacting you about a debt, [What Debt Collectors Can and Can't Do: Your Rights Under the FDCPA](/resources/article/fdcpa-collector-rights/) covers the federal rules on when and how collectors may contact you.
+More plain-English guides live in the [Debt Relief Tracker resources library](/resources/). If a collector is contacting you about a debt, [What Debt Collectors Can and Can't Do: Your Rights Under the FDCPA](/resources/article/fdcpa-collector-rights/) covers the federal rules on when and how collectors may contact you. And if the action has moved from your paycheck to your bank account, [Can a Debt Collector Freeze Your Bank Account? How Bank Levies Work](/resources/article/can-a-debt-collector-freeze-your-bank-account/) covers the account-side twin of this process.
 
 ---
 

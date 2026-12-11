@@ -60,6 +60,8 @@ Two lookalikes cause most of the confusion around judgment liens:
 
 And enforcement has a boundary the law itself marks: when a debtor dies, the debt doesn't pass to the family automatically — it becomes a claim against the estate. [What Happens to Debt When You Die? What Survivors Are (and Aren't) Responsible For](/resources/article/what-happens-to-debt-when-you-die/) covers when the estate pays, who can actually be pursued, and what collectors may and may not say to grieving relatives.
 
+And if the judgment behind the lien came from a missed deadline — a default — the judgment itself may be challengeable: [Missed the Court Date? How to Vacate a Default Judgment in a Debt Collection Case](/resources/article/vacate-default-judgment/) covers when a court can undo its own default judgment and what a motion to vacate can and can't fix.
+
 A judgment lien on your home is serious — it clouds title and can last for years — but it is not the same thing as losing the house, and the law gives homeowners real protections. Knowing which half of the story you're in is the first step to dealing with it.
 
 ## The short version

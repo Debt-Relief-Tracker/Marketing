@@ -58,6 +58,10 @@ Two lookalikes cause most of the confusion around judgment liens:
 - **If a lien exists, find out its terms.** When it was recorded, when it expires, whether it's been renewed, and whether the underlying judgment has been satisfied. Records beat assumptions. And if the credit-report entry for the underlying debt doesn't match your records, [How to Dispute an Error on Your Credit Report (and What Happens Next)](/resources/article/dispute-an-error-on-your-credit-report/) covers how to dispute it with the bureaus.
 - **Don't transfer the house to defeat a lien.** Moving property out of your name after a judgment is on the table can be a fraudulent transfer, with consequences worse than the lien. Deal with the lien through the lawful paths above instead.
 
+And enforcement has a boundary the law itself marks: when a debtor dies, the debt doesn't pass to the family automatically — it becomes a claim against the estate. [What Happens to Debt When You Die? What Survivors Are (and Aren't) Responsible For](/resources/article/what-happens-to-debt-when-you-die/) covers when the estate pays, who can actually be pursued, and what collectors may and may not say to grieving relatives.
+
+And if the judgment behind the lien came from a missed deadline — a default — the judgment itself may be challengeable: [Missed the Court Date? How to Vacate a Default Judgment in a Debt Collection Case](/resources/article/vacate-default-judgment/) covers when a court can undo its own default judgment and what a motion to vacate can and can't fix.
+
 A judgment lien on your home is serious — it clouds title and can last for years — but it is not the same thing as losing the house, and the law gives homeowners real protections. Knowing which half of the story you're in is the first step to dealing with it.
 
 ## The short version
